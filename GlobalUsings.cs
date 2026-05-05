@@ -1,0 +1,11 @@
+﻿global using GAME_ZONE.Data;
+global using GAME_ZONE.Models;
+global using GAME_ZONE.Settings;
+global using GAME_ZONE.ViewModel;
+global using Microsoft.EntityFrameworkCore;
+global using  System.ComponentModel.DataAnnotations;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Mvc.Rendering;
+global using Microsoft.EntityFrameworkCore.Metadata.Internal;
+global using GAME_ZONE.Services;
+global using GAME_ZONE.Attributes;

@@ -1,0 +1,371 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\games\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\games\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\viewmodel\\editgameformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:viewmodel\\editgameformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\wwwroot\\js\\game-form.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:wwwroot\\js\\game-form.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\services\\gamesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:services\\gamesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\services\\igamesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:services\\igamesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\games\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\games\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\games\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\wwwroot\\js\\game_index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:wwwroot\\js\\game_index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\games\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\viewmodel\\gameformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:viewmodel\\gameformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\viewmodel\\creategamefromviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:viewmodel\\creategamefromviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\settings\\filesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:settings\\filesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\wwwroot\\select2\\css\\select2.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:wwwroot\\select2\\css\\select2.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|c:\\users\\compu\\source\\repos\\game_zone\\game-zone.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62EC75B3-860D-2E7E-F720-C65882594FAB}|GAME-ZONE.csproj|solutionrelative:game-zone.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Controllers\\GamesController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAswF8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T18:05:39.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GamesService.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Services\\GamesService.cs",
+              "RelativeDocumentMoniker": "Services\\GamesService.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Services\\GamesService.cs",
+              "RelativeToolTip": "Services\\GamesService.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T18:03:22.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Games\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Games\\Edit.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwDcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T22:04:24.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditGameFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\EditGameFormViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\EditGameFormViewModel.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\EditGameFormViewModel.cs",
+              "RelativeToolTip": "ViewModel\\EditGameFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:02:47.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Games\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Details.cshtml",
+              "RelativeToolTip": "Views\\Games\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T19:34:09.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGamesService.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Services\\IGamesService.cs",
+              "RelativeDocumentMoniker": "Services\\IGamesService.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Services\\IGamesService.cs",
+              "RelativeToolTip": "Services\\IGamesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T18:05:50.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "game-form.js",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\js\\game-form.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\game-form.js",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\js\\game-form.js",
+              "RelativeToolTip": "wwwroot\\js\\game-form.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-04T18:34:23.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:57:37.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Games\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Create.cshtml",
+              "RelativeToolTip": "Views\\Games\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T18:04:56.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "favicon.ico - Icon [256x256, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "wwwroot\\favicon.ico",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\favicon.ico - Icon [256x256, 32 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\favicon.ico - Icon [256x256, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-05-05T04:16:37.511Z",
+              "EditorCaption": " - Icon [256x256, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T18:33:33.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Games\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Games\\Index.cshtml",
+              "RelativeToolTip": "Views\\Games\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T18:53:11.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Game_Index.js",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\js\\Game_Index.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\Game_Index.js",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\js\\Game_Index.js",
+              "RelativeToolTip": "wwwroot\\js\\Game_Index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-04T23:17:37.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-05T03:07:23.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GameFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\GameFormViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\GameFormViewModel.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\GameFormViewModel.cs",
+              "RelativeToolTip": "ViewModel\\GameFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:00:44.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateGameFromViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\CreateGameFromViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\CreateGameFromViewModel.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\ViewModel\\CreateGameFromViewModel.cs",
+              "RelativeToolTip": "ViewModel\\CreateGameFromViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:00:46.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T18:04:35.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FileSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Settings\\FileSettings.cs",
+              "RelativeDocumentMoniker": "Settings\\FileSettings.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\Settings\\FileSettings.cs",
+              "RelativeToolTip": "Settings\\FileSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T18:03:43.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "select2.min.css",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\select2\\css\\select2.min.css",
+              "RelativeDocumentMoniker": "wwwroot\\select2\\css\\select2.min.css",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\wwwroot\\select2\\css\\select2.min.css",
+              "RelativeToolTip": "wwwroot\\select2\\css\\select2.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-04T18:35:36.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "GlobalUsings.cs",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\GlobalUsings.cs",
+              "RelativeToolTip": "GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T17:57:25.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GAME-ZONE.csproj",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\GAME-ZONE.csproj",
+              "RelativeDocumentMoniker": "GAME-ZONE.csproj",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Game_Zone\\GAME-ZONE.csproj",
+              "RelativeToolTip": "GAME-ZONE.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T17:57:14.241Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
